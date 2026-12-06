@@ -1,0 +1,4 @@
+wandb/
+saves/
+__pycache__/
+.env/

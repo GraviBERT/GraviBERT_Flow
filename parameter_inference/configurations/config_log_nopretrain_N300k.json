@@ -1,0 +1,128 @@
+{
+  "dataset": {
+    "name": "Datasetnoise",
+    "simGWpath": "data/splits_et_dataset_v3_300k/train.json",
+    "val_path": "data/splits_et_dataset_v3_300k/val.json",
+    "test_path": "data/splits_et_dataset_v3_300k/test.json",
+    "output_dir": "newapprox_training_from_scratch",
+    "shuffle": true,
+    "batch_size": 90,
+    "num_workers": 0,
+    "pin_memory": false,
+    "pretrained": false,
+    "pretrained_model_path": "",
+    "test_size": 0.1,
+    "test_ratio": 0.1111111111111111,
+    "seed": 42,
+    "t_samples": 16384,
+    "normalize": true,
+    "min_max": false,
+    "scale_targets": true,
+    "log_distance": true,
+    "logit_boundary": false,
+    "lazy_loading": true,
+    "lazy_data_root": "",
+    "target_params": [
+      "mass1",
+      "mass2",
+      "chi_eff",
+      "distance"
+    ]
+  },
+  "wandb": {
+    "project": "GraviBERTFlow-testing_on_largePhen",
+    "entity": "default_entity",
+    "log_interval": 10,
+    "use_wandb": true,
+    "hyperparameters": {
+      "architecture": "GraviBERTFlow",
+      "lr": 0.0001,
+      "epochs": 120,
+      "loss_function": "NLL",
+      "loss_w": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "huber_delta": 0.1,
+      "optimizer": "AdamW",
+      "momentum": 0.9,
+      "weight_decay": 0.01,
+      "scheduler": "CosineWithWarmup",
+      "scheduler_gamma": 0.9,
+      "scheduler_step_size": 10,
+      "warmup_ratio": 0.1,
+      "min_lr_ratio": 0.01,
+      "total_steps": null,
+      "early_stopping_patience": 25,
+      "accumulation_steps": 1,
+      "log_interval": 10,
+      "visualize": false,
+      "use_test_loader": true,
+      "target_names": [
+        "mass1",
+        "mass2",
+        "chi_eff",
+        "distance"
+      ],
+      "encoding": "sinusoidal",
+      "num_layers": 4,
+      "dim_feedforward": 512,
+      "n_heads": 4,
+      "seq_len": 16384,
+      "d_model": 256,
+      "dropout": 0.2,
+      "input_size": 1,
+      "out_dim": 4,
+      "activation": "gelu",
+      "feature_extractor": "Inception time network",
+      "hidden_dims": [
+        64
+      ],
+      "mass_constraint": "raw",
+      "initial_conv_out_channels": 64,
+      "num_blocks": 3,
+      "modules_per_block": 3,
+      "bottleneck_channels_module": 32,
+      "filters_per_branch_module": [
+        32,
+        48,
+        64
+      ],
+      "kernel_sizes_module": [
+        10,
+        20,
+        40
+      ],
+      "downsample_stride": 2,
+      "downsample_kernel": 2,
+      "num_transforms": 32,
+      "num_bins": 32,
+      "tail_bound": 5.0,
+      "context_dim": 256,
+      "flow_hidden_dims": [
+        256,
+        256
+      ],
+      "conditioning_hidden_dims": [
+        512,
+        512
+      ],
+      "type": "coupling",
+      "details": "",
+      "filters": "time domain"
+    }
+  },
+  "pretrain": {
+    "project": "GraviBERTFlow-testing",
+    "pretrain_output_dir": "pretraining",
+    "epochs": 200,
+    "batch_size": 256,
+    "lr": 0.0001,
+    "masking_ratio": 0.15,
+    "mask_segment_len": 32
+  },
+  "experiment_name": "IPhenom 300k dataset, no-pretrain, log, scaling N300k (N=300000)",
+  "output_dir": "experiments"
+}

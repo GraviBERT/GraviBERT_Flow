@@ -1,0 +1,7 @@
+data/
+figures/
+__pycache__/
+.ipynb_checkpoints/
+# private helpers
+collect_inputs.py
+check_*.py

@@ -1,0 +1,50 @@
+{
+  "_doc": "Real GWOSC events for the GraviBERTFlow real-data test. Strain = 4096 s / 4 kHz GWOSC HDF5 (cache name = <event>_<ifo>.hdf5). PE = GWTC-2.1 PEDataRelease (cosmo variant; GWTC-1 files lack geocent_time/psi). GPS below is the coarse event-API value (0.1 s) and is NEVER used for alignment.",
+  "pe_key_preference": ["C01:IMRPhenomXPHM", "C01:Mixed"],
+  "events": [
+    {
+      "name": "GW150914_095045", "common": "GW150914", "run": "O1", "catalog": "GWTC-2.1-confident", "version": 4,
+      "gps_coarse": 1126259462.4, "detectors": ["H1", "L1"],
+      "strain": {
+        "H1": {"gps_start": 1126256640, "url": "https://gwosc.org/archive/data/O1/1126170624/H-H1_LOSC_4_V1-1126256640-4096.hdf5"},
+        "L1": {"gps_start": 1126256640, "url": "https://gwosc.org/archive/data/O1/1126170624/L-L1_LOSC_4_V1-1126256640-4096.hdf5"}
+      },
+      "pe_file": "IGWN-GWTC2p1-v2-GW150914_095045_PEDataRelease_mixed_cosmo.h5",
+      "pe_url": "https://zenodo.org/api/records/6513631/files/IGWN-GWTC2p1-v2-GW150914_095045_PEDataRelease_mixed_cosmo.h5/content",
+      "notes": "q~0.8, network SNR 26 (H1 ~20, L1 ~13). Clean."
+    },
+    {
+      "name": "GW170814_103043", "common": "GW170814", "run": "O2", "catalog": "GWTC-2.1-confident", "version": 4,
+      "gps_coarse": 1186741861.5, "detectors": ["H1", "L1"],
+      "strain": {
+        "H1": {"gps_start": 1186738176, "url": "https://gwosc.org/archive/data/O2_4KHZ_R1/1185939456/H-H1_GWOSC_O2_4KHZ_R1-1186738176-4096.hdf5"},
+        "L1": {"gps_start": 1186738176, "url": "https://gwosc.org/archive/data/O2_4KHZ_R1/1185939456/L-L1_GWOSC_O2_4KHZ_R1-1186738176-4096.hdf5"}
+      },
+      "pe_file": "IGWN-GWTC2p1-v2-GW170814_103043_PEDataRelease_mixed_cosmo.h5",
+      "pe_url": "https://zenodo.org/api/records/6513631/files/IGWN-GWTC2p1-v2-GW170814_103043_PEDataRelease_mixed_cosmo.h5/content",
+      "notes": "q~0.8, network SNR 17.7 (L1 ~15, H1 ~9). Clean, three-detector event."
+    },
+    {
+      "name": "GW190412_053044", "common": "GW190412", "run": "O3a", "catalog": "GWTC-2.1-confident", "version": 4,
+      "gps_coarse": 1239082262.1, "detectors": ["H1", "L1"],
+      "strain": {
+        "H1": {"gps_start": 1239080215, "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190412/v4/H-H1_GWOSC_4KHZ_R1-1239080215-4096.hdf5"},
+        "L1": {"gps_start": 1239080215, "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190412/v4/L-L1_GWOSC_4KHZ_R1-1239080215-4096.hdf5"}
+      },
+      "pe_file": "IGWN-GWTC2p1-v2-GW190412_053044_PEDataRelease_mixed_cosmo.h5",
+      "pe_url": "https://zenodo.org/api/records/6513631/files/IGWN-GWTC2p1-v2-GW190412_053044_PEDataRelease_mixed_cosmo.h5/content",
+      "notes": "q~0.28 (the high-mass-ratio case), network SNR 19.8 (L1 ~16, H1 ~9). Higher modes + precession measurable -> stress for IMRPhenomD training. Mc_det ~14.6, above the training prior's lower edge."
+    },
+    {
+      "name": "GW190521_074359", "common": "GW190521_074359", "run": "O3a", "catalog": "GWTC-2.1-confident", "version": 2,
+      "gps_coarse": 1242459857.4, "detectors": ["H1", "L1"],
+      "strain": {
+        "H1": {"gps_start": 1242457810, "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190521_074359/v2/H-H1_GWOSC_4KHZ_R1-1242457810-4096.hdf5"},
+        "L1": {"gps_start": 1242457810, "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190521_074359/v2/L-L1_GWOSC_4KHZ_R1-1242457810-4096.hdf5"}
+      },
+      "pe_file": "IGWN-GWTC2p1-v2-GW190521_074359_PEDataRelease_mixed_cosmo.h5",
+      "pe_url": "https://zenodo.org/api/records/6513631/files/IGWN-GWTC2p1-v2-GW190521_074359_PEDataRelease_mixed_cosmo.h5/content",
+      "notes": "q~0.8, network SNR 25.9. Not the high-mass GW190521_030229 (M_det ~250, outside the training prior)."
+    }
+  ]
+}

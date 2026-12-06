@@ -1,0 +1,17 @@
+aquarel
+h5py
+joblib
+matplotlib
+nflows
+numpy
+optuna
+pandas
+pycbc
+scikit-learn
+scipy
+seaborn
+torch
+tqdm
+wandb
+corner
+PyWavelets>=1.4
